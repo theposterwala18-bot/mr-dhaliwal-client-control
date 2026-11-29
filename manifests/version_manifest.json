@@ -1,12 +1,12 @@
 {
   "payload": {
     "manifest_type": "version_manifest",
-    "generated_at": "2026-11-22T09:01:30Z",
-    "latest_version": "1.0.238",
+    "generated_at": "2026-11-29T13:59:58Z",
+    "latest_version": "1.0.239",
     "minimum_version": "1.0.0",
-    "download_url": "https://github.com/theposterwala18-bot/mr-dhaliwal-client-control/releases/latest/download/MrDhaliwalCreation_Setup_v1.0.238.exe",
+    "download_url": "https://github.com/theposterwala18-bot/mr-dhaliwal-client-control/releases/latest/download/MrDhaliwalCreation_Setup_v1.0.239.exe",
     "force_update": false,
     "message": "Latest client package ready aa."
   },
-  "signature": "jgQIWfGiWWQObu90/qZz3wXxjOWZSymTvnu2gLQhVcpFEvNcZJIDZCZCDssSIIKZb+3l1ACv56JmuxiFoGTxCA=="
+  "signature": "8aSKk7XX9Wyq6c3mbVpvUODw1I93gfWDui4aeipRbmGEkiWgblhZKq0OjtfZ8+3UrGQOAD9q0bDSylmlE6ndCA=="
 }
