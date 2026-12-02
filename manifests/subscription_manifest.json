@@ -1,7 +1,7 @@
 {
   "payload": {
     "manifest_type": "subscription_manifest",
-    "generated_at": "2026-11-29T13:59:58Z",
+    "generated_at": "2026-12-02T02:40:41Z",
     "client_count": 40,
     "clients": {
       "9abc4b09abecb3b021679bfce2839f4f1cea2e1a7405e560b99826f4b70339b2": {
@@ -34,7 +34,8 @@
         "client_name": "THE KHIVA KALAN MPCASS LTD",
         "device_hash": "fe7c9ffae889dff7ca3b04c2faae001e99ea1568b002700ba6c9432acee94517",
         "device_hashes": [
-          "fe7c9ffae889dff7ca3b04c2faae001e99ea1568b002700ba6c9432acee94517"
+          "fe7c9ffae889dff7ca3b04c2faae001e99ea1568b002700ba6c9432acee94517",
+          "9bcdc59546391b8d97c08f0dd155fa6ac4153e910e64f0a38dacc0f43b40ef00"
         ],
         "allowed_ip": "",
         "status": "paid",
@@ -863,5 +864,5 @@
       }
     }
   },
-  "signature": "zcb3MQv1LY8z8i373TowzDvbJcBKw1xijT8mxRz8r+y+y/xYlogr1uVBBrcNmbeQlxfdE1O7GndbB/WQpTKdBg=="
+  "signature": "GU0CqOa3u+RUGTjWBP5ThNTR/BT6M2rwaRU8w9xOwpKBRTM8AUZsfywSjZOwRk7FzCEJnQYmbvFJPj1Jy81/CQ=="
 }
