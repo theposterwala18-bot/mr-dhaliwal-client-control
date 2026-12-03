@@ -1,7 +1,7 @@
 {
   "payload": {
     "manifest_type": "subscription_manifest",
-    "generated_at": "2026-12-02T02:41:35Z",
+    "generated_at": "2026-12-03T15:02:57Z",
     "client_count": 40,
     "clients": {
       "9abc4b09abecb3b021679bfce2839f4f1cea2e1a7405e560b99826f4b70339b2": {
@@ -865,5 +865,5 @@
       }
     }
   },
-  "signature": "JAVn7uL8arcaNC2m0k9Y1mfFwPVYjl1gshfcr+Wg39Eh53VDv6Pw4cnyDi2/jr0TqipkNAo2D3HP+INnOGQmBw=="
+  "signature": "RHiUdlLg+0qGf3PAvdDAKAXfCO6RynLcZR1X51ON+UQi68VpI4KYEsIltMWflaFY4uYafo9rYEJOxZqvaNXPAA=="
 }
